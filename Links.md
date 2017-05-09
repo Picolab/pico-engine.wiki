@@ -1,4 +1,5 @@
-The official wiki is at https://picolabs.atlassian.net/wiki/. Please let us (the Pico Labs team) know when you run into anything old, confusing, or downright incorrect:
+The official wiki is at https://picolabs.atlassian.net/wiki/. Please let us know when you run into anything confusing, wrong, or insufficiently documented:
 
 https://github.com/Picolab/wiki-issues/issues
+
 http://forum.picolabs.io/
